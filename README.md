@@ -1,4 +1,4 @@
-# ClipVault 📋
+# ClipVault
 
 A native, privacy-focused macOS clipboard history manager built with SwiftUI.
 
